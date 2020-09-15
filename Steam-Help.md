@@ -21,6 +21,6 @@ This page will walk you through each one:
 
 5. Click the Games menu and choose `Add a Non-Steam Game to My Library`
 
-6. _"I got locked out of my Steam account and have to finish school, so I will finish this page later"_
+6. _"I got locked out of my Steam account, so I guess I will finish this page later :/"_
 
 ## Method #3: Use custom commands to add the app
