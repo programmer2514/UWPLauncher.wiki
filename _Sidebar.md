@@ -1,4 +1,8 @@
-- [Home](https://github.com/calclover2514/UWPLauncher/wiki)
-  * [GUI Features](https://github.com/calclover2514/UWPLauncher/wiki/GUI-Features)
-  * [Command List](https://github.com/calclover2514/UWPLauncher/wiki/Command-List)
-  * [Steam Help](https://github.com/calclover2514/UWPLauncher/wiki/Steam-Help)
+<details open>
+  <summary><a href="https://github.com/calclover2514/UWPLauncher/wiki">Home</a></summary>
+  <ul>
+    <li><a href="https://github.com/calclover2514/UWPLauncher/wiki/GUI-Features">GUI Features</a></li>
+    <li><a href="https://github.com/calclover2514/UWPLauncher/wiki/Command-List">Command List</a></li>
+    <li><a href="https://github.com/calclover2514/UWPLauncher/wiki/Steam-Help">Steam Help</a></li>
+  </ul>
+</details>
