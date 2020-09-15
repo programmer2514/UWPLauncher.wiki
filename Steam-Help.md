@@ -1,9 +1,11 @@
+# Adding a UWP App/Game to Steam
+
 There are several methods available for adding a UWP application to Steam.
 This page will walk you through each one:
 
-# Method #1: Use `Create Shortcut` to add the app
+## Method #1: Use `Create Shortcut` to add the app
 
-# Method #2: Use `Command Copy` to add the app
+## Method #2: Use `Command Copy` to add the app
 
 | Pros                                                       | Cons                                                               |
 |------------------------------------------------------------|--------------------------------------------------------------------|
@@ -21,4 +23,4 @@ This page will walk you through each one:
 
 6. _"I got locked out of my Steam account and have to finish school, so I will finish this page later"_
 
-# Method #3: Use custom commands to add the app
+## Method #3: Use custom commands to add the app
