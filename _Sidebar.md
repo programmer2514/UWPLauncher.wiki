@@ -1,5 +1,5 @@
 <details open>
-  <summary><a href="https://github.com/calclover2514/UWPLauncher/wiki">Home</a></summary>
+  <summary><a href="https://github.com/calclover2514/UWPLauncher/wiki">Index</a></summary>
   <ul>
     <li><a href="https://github.com/calclover2514/UWPLauncher/wiki/GUI-Features">GUI Features</a></li>
     <li><a href="https://github.com/calclover2514/UWPLauncher/wiki/Command-List">Command List</a></li>
