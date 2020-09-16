@@ -20,11 +20,14 @@ If the name switch is omitted, AppID should be the unique identifier of the app 
 
 If the name switch is specified, AppID should be the literal name of the app to launch
   Ex:  uwplauncher --name Calculator
-
-More examples:
-  Launch Bing Weather fullscreen using the name switch:
-    uwplauncher -f -n Weather
-  Add 3D Viewer to the current user's desktop omitting the name switch:
-    uwplauncher -l Microsoft.Microsoft3DViewer_8wekyb3d8bbwe!Microsoft.Microsoft3DViewer
 ```
+
+## Examples
+- Launch Bing Weather fullscreen using the name switch:
+  - uwplauncher -f -n Weather
+- Add 3D Viewer to the current user's desktop omitting the name switch:
+  - uwplauncher -l Microsoft.Microsoft3DViewer_8wekyb3d8bbwe!Microsoft.Microsoft3DViewer
+
+&nbsp;
+
 _If you would like more documentation of available commands, please [post an issue](https://github.com/calclover2514/UWPLauncher/issues/new) and I will update this wiki page as soon as possible._
