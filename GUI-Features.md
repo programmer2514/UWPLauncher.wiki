@@ -1,6 +1,6 @@
 ![GUI Diagram](https://imgur.com/PRp9GsG.png)
 
-#
+## Description
 
 * ​Blue Rectangle (🟦)
 
@@ -18,7 +18,7 @@
 
     * Below is a table of each button, what they do, and their respective keyboard shortcut
 
-#
+## List of Buttons
 
 |                                      Button | Keyboard Shortcut | Description                                                                       |
 |--------------------------------------------:|:-----------------:|-----------------------------------------------------------------------------------|
