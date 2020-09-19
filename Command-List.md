@@ -26,10 +26,12 @@ If the name switch is specified, AppID should be the literal name of the app to 
 ```
 
 ## Examples
-- Launch Bing Weather fullscreen using the name switch:
-  - uwplauncher -f -n Weather
-- Add 3D Viewer to the current user's desktop omitting the name switch:
-  - uwplauncher -l Microsoft.Microsoft3DViewer_8wekyb3d8bbwe!Microsoft.Microsoft3DViewer
+- Launch **Bing Weather** fullscreen using the name switch:
+  - `uwplauncher -f -n Weather`
+- Add **3D Viewer** to the current user's desktop omitting the name switch:
+  - `uwplauncher -l Microsoft.Microsoft3DViewer_8wekyb3d8bbwe!Microsoft.Microsoft3DViewer`
+- Extract the icon from **Calculator** as a png using the name switch:
+  - `uwplauncher -i -p -n Calculator`
 
 &nbsp;
 
