@@ -15,7 +15,7 @@ Options:
   /L, -l, --link               Create a link to the specified application instead of launching it
   /N, -n, --name               Specifies that AppID should be a name, if omitted, uses unique ID
   /P, -p, --png                Outputs a .png instead of a .ico, only used with --get-icon
-  /S, -s, --add-to-steam       Adds the specified application to Steam, NOT IMPLEMENTED
+  /S, -s, --add-to-steam       Adds the specified application to Steam
   /U, -u, --update-lists       Updates the lists necessary to perform operations, standalone
 
 If the name switch is omitted, AppID should be the unique identifier of the app to launch
