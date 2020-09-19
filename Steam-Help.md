@@ -5,7 +5,7 @@ This page will walk you through each one:
 
 ## Method #1: Use the automated `Add to Steam` menu
 
-6. _I got locked out of my Steam account, so I haven't been able to fully implement this yet :/_
+1. _Coming Soon :P_
 
 ## Method #2: Use `Create Shortcut` to add the app
 
@@ -23,8 +23,20 @@ This page will walk you through each one:
 
 4. Launch Steam
 
-5. Click the Games menu and choose `Add a Non-Steam Game to My Library`
+5. Click `Add a Game` in the bottom left corner and choose `Add a Non-Steam Game`
 
-6. 
+6. Select `Browse...`
+
+7. Navigate to `C:\Windows\` and select `explorer.exe`
+
+8. Right click `explorer` in the left pane and select `Properties...`
+
+9. In the box that says `explorer`, replace that with the name of your app (e.g. `Calculator`)
+
+10. In the target box, delete everything and paste in the launch command you copied in step #3
+
+11. If you wish, you can also select a custom icon by clicking `Choose Icon...`
+
+12. Select `Close` and you are done!
 
 ## Method #4: Use custom commands to add the app
