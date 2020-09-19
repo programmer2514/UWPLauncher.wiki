@@ -3,7 +3,7 @@
 There are several methods available for adding a UWP application to Steam.
 This page will walk you through each one:
 
-_NOTE: If you would like to extract the icon from an application to use in one of these, see [Extracting Application Icons]()_
+_NOTE: If you would like to extract the icon from an application to use in one of these, see [Extracting Application Icons](https://github.com/calclover2514/UWPLauncher/wiki/Extracting-Application-Icons)_
 
 ## Method #1: Use the automated `Add to Steam` menu
 
