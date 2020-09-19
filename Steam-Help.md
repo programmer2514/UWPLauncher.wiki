@@ -1,3 +1,3 @@
-# Adding a UWP App/Game to Steam
+## Adding a UWP App/Game to Steam
 
 1. 
