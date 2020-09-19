@@ -2,8 +2,8 @@ The following is the help text displayed by the application when the switch `/?`
 ```
 Executes or creates a link to any Universal Windows Program.
 
-uwplauncher [option] [-n] [appid]
-UWPLAUNCHER [OPTION] [/N] [APPID]
+uwplauncher [option] [-p] [-n] [appid]
+UWPLAUNCHER [OPTION] [/P] [/N] [APPID]
 
 Options:
   /C, -c, --clean-data         Remove psexec.exe, app lists, and converted .ico files, standalone
@@ -11,8 +11,11 @@ Options:
   /F, -f, --fullscreen         Launch the specified application in fullscreen mode
   /G, -g, --gui                Start the application in GUI mode, standalone
   /?, -h, --help               Shows this help text, standalone
+  /I, -i, --get-icon           Extracts the icon of the specified application instead of launching it
   /L, -l, --link               Create a link to the specified application instead of launching it
   /N, -n, --name               Specifies that AppID should be a name, if omitted, uses unique ID
+  /P, -p, --png                Outputs a .png instead of a .ico, only used with --get-icon
+  /S, -s, --add-to-steam       Adds the specified application to Steam, NOT IMPLEMENTED
   /U, -u, --update-lists       Updates the lists necessary to perform operations, standalone
 
 If the name switch is omitted, AppID should be the unique identifier of the app to launch
