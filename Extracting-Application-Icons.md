@@ -1,3 +1,3 @@
-## Extract `.png` file
+## Extracting `.png` file
 
-## Extract `.ico` file
+## Extracting `.ico` file
