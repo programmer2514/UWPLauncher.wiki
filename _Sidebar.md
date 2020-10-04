@@ -9,6 +9,7 @@
     <ul>
       <li><a href="https://github.com/calclover2514/UWPLauncher/wiki/GUI-Features#description">Description</a></li>
       <li><a href="https://github.com/calclover2514/UWPLauncher/wiki/GUI-Features#list-of-buttons">List of Buttons</a></li>
+      <li><a href="https://github.com/calclover2514/UWPLauncher/wiki/GUI-Features#list-of-buttons">Extra Menu Options</a></li>
     </ul>
     <li><a href="https://github.com/calclover2514/UWPLauncher/wiki/Command-List">Command List</a></li>
     <ul>
