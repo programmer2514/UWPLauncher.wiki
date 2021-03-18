@@ -10,7 +10,7 @@
 
   * App list - Lists every **WINDOWS STORE** app installed by the current user
 
-    * You must select one of these first to use any of the actions in the green rectangle (excluding the last two)
+    * You must select one of these first to use any of the actions in the green rectangle (excluding the last one)
 
 * ​Green Rectangle (🟩)
 
